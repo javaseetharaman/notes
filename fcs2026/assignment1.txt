@@ -1,0 +1,30 @@
+FCS Assignment 1: Submit in a separate note with relevant tables, diagrams
+Last date: 15Dec2026, Tuesday
+
+1. Block diagram, Parts of Computer
+
+2. Discuss below System and Application software with examples (Compiler, Interpreter, Device Driver, Notepad Vs IDE Vs MS Office, Operating System)
+
+3. Discuss below jobs, their qualification, their task, input/output, tools they use in a waterfall software development cycle with a realtime example
+a. Business Analyst
+b. Lanuage Translation expert
+c. Developer
+d. Team/Tech Lead
+e. Architect
+f. Deployment Engg (DevOps)
+g. Tester (QA)
+h. Tester (UAT)
+i. Manual Writer
+
+4. Explain below
+a. Number Systems and its various types
+b. What is Mime Type and how Text, Numbers, Images, Videos are converted into binary before stored in computer memory
+c. ASCII and UTF
+d. Decimal to Binary and Binary to Decimal conversion
+
+5. Discuss below with relevant diagrams
+a. stand alone computer
+b. computer network
+c. Protocol
+d. Topology
+e. Addressing a network computer vs your house address
